@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Awesome Automated Time-Off Management Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#17153b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="260" rx="16" fill="url(#bgGrad)"/>
+  <rect width="900" height="260" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs (kept subtle and behind foreground) -->
+  <circle cx="160" cy="70" r="130" fill="url(#orb1)">
+    <animate attributeName="cx" values="160;210;160" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="70;95;70" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="740" cy="190" r="150" fill="url(#orb2)">
+    <animate attributeName="cx" values="740;690;740" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="190;160;190" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Floating Pills (peripheral, low opacity, never overlapping title) -->
+  <g opacity="0.35">
+    <rect x="44" y="34" width="110" height="24" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="99" y="50" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#7dd3fc" text-anchor="middle">
+      PTO Approved
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4.5s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="735" y="32" width="122" height="24" rx="12" fill="#1e293b" stroke="#a855f7" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="796" y="48" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#d8b4fe" text-anchor="middle">
+      Auto-Accrual
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,6; 0,0" dur="5.2s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="64" y="202" width="118" height="24" rx="12" fill="#1e293b" stroke="#818cf8" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,5; 0,0" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="123" y="218" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#a5b4fc" text-anchor="middle">
+      Slack &amp; Teams
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,5; 0,0" dur="5s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="720" y="202" width="136" height="24" rx="12" fill="#1e293b" stroke="#34d399" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="788" y="218" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#6ee7b7" text-anchor="middle">
+      Holiday Sync
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.8s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, high contrast) -->
+  <g>
+    <text x="450" y="108" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#f8fafc" text-anchor="middle" letter-spacing="-0.5">
+      Awesome Automated Time-Off Management
+    </text>
+    <rect x="290" y="124" width="320" height="4" rx="2" fill="url(#accentGrad)">
+      <animate attributeName="width" values="280;340;280" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="310;280;310" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="450" y="156" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#cbd5e1" text-anchor="middle">
+      Curated Open-Source PTO, Leave Accrual, ChatOps Bots, Holiday APIs &amp; SaaS Platforms
+    </text>
+  </g>
+</svg>

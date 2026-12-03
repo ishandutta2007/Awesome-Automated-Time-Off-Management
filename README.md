@@ -1,38 +1,73 @@
-# Awesome-Automated-Time-Off-Management
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Automated Time-Off Management Banner" width="100%"/>
+</p>
 
-# Awesome Automated Time-Off Management [![Awesome](https://awesome.re)](https://awesome.re)
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Automated-Time-Off-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Automated-Time-Off-Management?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🗓️ Awesome Automated Time-Off Management
 
+> **Top Automated Time-Off Management, PTO Tracking & Leave Automation Tools (Open-Source & SaaS)** 🌟 *Star this repository if you find it useful!* 🌟
 
-Top Automated Time Off Management (Opensource) 🌟 Star if you like it! 🌟
+A curated, SEO-friendly directory of the best **open-source automated time-off management software**, **dedicated PTO & absence tracking tools** (Timetastic, Calamari, LeaveBoard, and Vacation Tracker alternatives), **open-source HRIS & ERP suites** with automated leave accrual and multi-level approval workflows, **Slack & Microsoft Teams ChatOps leave bots**, **shared team holiday calendars & public holiday APIs**, and **commercial SaaS time-off platforms**.
 
+---
 
+## 📑 Contents
 
-A curated list of the best open-source automated time-off management software, dedicated PTO & absence tracking tools (Timetastic / Calamari / LeaveBoard / Vacation Tracker alternatives), open-source HRIS suites with automated leave accrual & approval workflows, Slack/Microsoft Teams ChatOps leave bots, shared team holiday calendars, and commercial SaaS time-off platforms.
+- [🛠️ Open-Source Software](#-open-source-software)
+  - [🏖️ Dedicated Open-Source PTO, Vacation & Leave Management Tools](#️-dedicated-open-source-pto-vacation--leave-management-tools)
+  - [🏢 Open-Source HRIS & ERP Suites with Automated Leave Accrual & Approvals](#-open-source-hris--erp-suites-with-automated-leave-accrual--approvals)
+  - [🤖 Slack & Microsoft Teams ChatOps Leave Bots & Workflow Automation](#-slack--microsoft-teams-chatops-leave-bots--workflow-automation)
+  - [⏱️ Time Tracking, Shift Rostering & Coverage Optimization Tools](#️-time-tracking-shift-rostering--coverage-optimization-tools)
+  - [📅 Shared Team Calendars, CalDAV & Public Holiday APIs](#-shared-team-calendars-caldav--public-holiday-apis)
+- [☁️ SaaS / Hosted Platforms](#-saas--hosted-platforms)
+  - [📊 Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [🤝 Contributing](#-contributing)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [📄 License](#-license)
 
+---
 
+## 🛠️ Open-Source Software
 
-## Contents
+### 🏖️ Dedicated Open-Source PTO, Vacation & Leave Management Tools
 
+* [TimeOff.Management](https://github.com/timeoff-management/timeoff-management-application) [![GitHub stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers) - Simple, open-source employee absence, PTO, and public holiday tracking application featuring team calendars, automated approval workflows, carry-over rules, and regional holiday presets.
+* [Jorani](https://github.com/bbalet/jorani) [![GitHub stars](https://img.shields.io/github/stars/bbalet/jorani?style=social&color=white)](https://github.com/bbalet/jorani/stargazers) - Free, open-source leave and overtime management system designed for small and medium organizations with multi-level manager approvals, leave balance counters, and CSV/Excel reporting.
+* [OpenLeave / LeaveWizard](https://github.com/topics/leave-management) - Community-driven open-source PTO and vacation tracking utilities built with modern web stacks for self-hosted teams.
 
+### 🏢 Open-Source HRIS & ERP Suites with Automated Leave Accrual & Approvals
 
-- [Open-Source Software](#open-source-software)
+* [Odoo Time Off](https://github.com/odoo/odoo) [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) - Modular open-source ERP and HR application supporting automated accrual plans, double-validation approvals, public holiday syncing, and department capacity calendars.
+* [Frappe HR](https://github.com/frappe/hrms) [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) - Modern, full-featured open-source HR and payroll software featuring automated leave accrual policies, leave encashment, compensatory off requests, holiday lists, and multi-stage approval workflows.
+* [Horilla HRMS](https://github.com/horilla-opensource/horilla) [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) - Comprehensive open-source HRMS built with Python and Django featuring automated leave allocation, carry-forward logic, compensatory leave requests, and manager approval dashboards.
+* [OrangeHRM (Open Source)](https://github.com/orangehrm/orangehrm) [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) - Established open-source Human Resource Management (HRM) system offering configurable PTO accrual rules, leave entitlement tracking, blackout dates, and team leave calendars.
+* [IceHrm](https://github.com/gamonoid/icehrm) [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers) - Open-source Human Resource Management system designed for distributed teams with multi-country holiday calendars, leave carry-forward rules, and approval notifications.
 
-  - [Dedicated Open-Source PTO, Vacation & Leave Management Tools](#dedicated-open-source-pto-vacation--leave-management-tools)
+### 🤖 Slack & Microsoft Teams ChatOps Leave Bots & Workflow Automation
 
-  - [Open-Source HRIS & ERP Suites with Automated Leave Accrual & Approvals](#open-source-hris--erp-suites-with-automated-leave-accrual--approvals)
+* [n8n](https://github.com/n8n-io/n8n) [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) - Fair-code / open-source workflow automation platform with native Slack, Microsoft Teams, Google Calendar, PostgreSQL, and AI Agent nodes for building automated PTO approval and out-of-office status bots.
+* [Activepieces](https://github.com/activepieces/activepieces) [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers) - Open-source no-code automation platform for connecting Slack slash commands, manager approval cards, and shared Google/Outlook team calendars.
+* [Botpress](https://github.com/botpress/botpress) [![GitHub stars](https://img.shields.io/github/stars/botpress/botpress?style=social&color=white)](https://github.com/botpress/botpress/stargazers) - Open-source conversational AI platform for building Slack and Teams employee assistants that check PTO balances and submit time-off requests.
 
-  - [Slack & Microsoft Teams ChatOps Leave Bots & Workflow Automation (AttendanceBot / Pause Alternatives)](#slack--microsoft-teams-chatops-leave-bots--workflow-automation-attendancebot--pause-alternatives)
+### ⏱️ Time Tracking, Shift Rostering & Coverage Optimization Tools
 
-  - [Time Tracking, Shift Rostering & Coverage Optimization Tools](#time-tracking-shift-rostering--coverage-optimization-tools)
+* [SolidTime](https://github.com/solidtime-io/solidtime) [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers) - Modern, open-source time-tracking application built with Laravel and Vue featuring team workspaces and project availability tracking.
+* [Kimai](https://github.com/kimai/kimai) [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) - Popular open-source time-tracking and attendance web application featuring vacation/sick-leave logging, overtime balance tracking, and team reports.
+* [Timefold Solver](https://github.com/TimefoldAI/timefold-solver) [![GitHub stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers) - Open-source AI constraint solver widely used to automate shift scheduling and ensure minimum staffing coverage before approving time-off requests.
 
-  - [Shared Team Calendars, CalDAV & Public Holiday APIs](#shared-team-calendars-caldav--public-holiday-apis)
+### 📅 Shared Team Calendars, CalDAV & Public Holiday APIs
 
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
-- [Contributing](#contributing)
-
-- [License](#license)
+* [Cal.com](https://github.com/calcom/cal.com) [![GitHub stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers) - Open-source scheduling infrastructure for managing team availability, out-of-office blocks, and automated calendar routing.
+* [python-holidays](https://github.com/vacanza/holidays) [![GitHub stars](https://img.shields.io/github/stars/vacanza/holidays?style=social&color=white)](https://github.com/vacanza/holidays/stargazers) - Fast, efficient open-source Python library for generating country, state, and province holiday sets in HR and leave management applications.
+* [Nager.Date](https://github.com/nager/Nager.Date) [![GitHub stars](https://img.shields.io/github/stars/nager/Nager.Date?style=social&color=white)](https://github.com/nager/Nager.Date/stargazers) - Open-source public holiday calculation API and .NET library supporting over 100 countries for automatically excluding bank holidays from PTO deductions.
+* [Nextcloud Calendar](https://github.com/nextcloud/calendar) [![GitHub stars](https://img.shields.io/github/stars/nextcloud/calendar?style=social&color=white)](https://github.com/nextcloud/calendar/stargazers) - Self-hosted CalDAV calendar platform enabling teams to publish and subscribe to shared "Out of Office" and PTO feeds.
 
 
 
@@ -40,85 +75,9 @@ A curated list of the best open-source automated time-off management software, d
 
 
 
-## Open-Source Software
+## ☁️ SaaS / Hosted Platforms
 
-
-
-### Dedicated Open-Source PTO, Vacation & Leave Management Tools
-
-
-
-* [TimeOff.Management](https://timeoff.management) - Simple, open-source employee absence, PTO, and public holiday tracking application featuring team calendars, automated approval workflows, carry-over rules, and regional holiday presets. ([Source Code](https://github.com))
-
-* [Jorani](https://jorani.org) - Free, open-source leave and overtime management system designed for small and medium organizations with multi-level manager approvals, leave balance counters, and CSV/Excel reporting. ([Source Code](https://github.com))
-
-* [Absentify (Open-Source Community / Self-Hosted)](https://absentify.com) - Modern leave and absence management tool integrated with Microsoft Teams and Outlook calendars for tracking vacation, sick leave, and remote work. ([Source Code](https://github.com))
-
-* [LeaveWizard / OpenLeave](https://github.com) - Community-driven open-source PTO and vacation tracking utilities built with modern web stacks for self-hosted teams.
-
-
-
-### Open-Source HRIS & ERP Suites with Automated Leave Accrual & Approvals
-
-
-
-* [Frappe HR](https://frappehr.com) - Modern, full-featured open-source HR and payroll software featuring automated leave accrual policies, leave encashment, compensatory off requests, holiday lists, and multi-stage approval workflows. ([Source Code](https://github.com))
-
-* [OrangeHRM (Open Source)](https://orangehrm.com) - Established open-source Human Resource Management (HRM) system offering configurable PTO accrual rules, leave entitlement tracking, blackout dates, and team leave calendars. ([Source Code](https://github.com))
-
-* [Horilla HRMS](https://horilla.com) - Comprehensive open-source HRMS built with Python and Django featuring automated leave allocation, carry-forward logic, compensatory leave requests, and manager approval dashboards. ([Source Code](https://github.com))
-
-* [Odoo Time Off](https://odoo.com) - Modular open-source ERP and HR application supporting automated accrual plans, double-validation approvals, public holiday syncing, and department capacity calendars. ([Source Code](https://github.com))
-
-* [IceHrm](https://icehrm.com) - Open-source Human Resource Management system designed for distributed teams with multi-country holiday calendars, leave carry-forward rules, and approval notifications. ([Source Code](https://github.com))
-
-* [Sentrifugo](http://sentrifugo.com) - Free and open-source HRMS featuring configurable leave types, holiday calendars, and employee self-service request portals. ([Source Code](https://github.com))
-
-
-
-### Slack & Microsoft Teams ChatOps Leave Bots & Workflow Automation (AttendanceBot / Pause Alternatives)
-
-
-
-* [n8n](https://n8n.io) - Fair-code / open-source workflow automation platform with native Slack, Microsoft Teams, Google Calendar, PostgreSQL, and AI Agent nodes for building automated PTO approval and out-of-office status bots. ([Source Code](https://github.com))
-
-* [Activepieces](https://activepieces.com) - Open-source no-code automation platform for connecting Slack slash commands, manager approval cards, and shared Google/Outlook team calendars. ([Source Code](https://github.com))
-
-* [Botpress](https://botpress.com) - Open-source conversational AI platform for building Slack and Teams employee assistants that check PTO balances and submit time-off requests. ([Source Code](https://github.com))
-
-
-
-### Time Tracking, Shift Rostering & Coverage Optimization Tools
-
-
-
-* [Kimai](https://kimai.org) - Popular open-source time-tracking and attendance web application featuring vacation/sick-leave logging, overtime balance tracking, and team reports. ([Source Code](https://github.com))
-
-* [SolidTime](https://solidtime.io) - Modern, open-source time-tracking application built with Laravel and Vue featuring team workspaces and project availability tracking. ([Source Code](https://github.com))
-
-* [Timefold Solver (formerly OptaPlanner)](https://timefold.ai) - Open-source AI constraint solver widely used to automate shift scheduling and ensure minimum staffing coverage before approving time-off requests. ([Source Code](https://github.com))
-
-
-
-### Shared Team Calendars, CalDAV & Public Holiday APIs
-
-
-
-* [Nager.Date](https://nager.at) - Open-source public holiday calculation API and .NET library supporting over 100 countries for automatically excluding bank holidays from PTO deductions. ([Source Code](https://github.com))
-
-* [python-holidays](https://readthedocs.io) - Fast, efficient open-source Python library for generating country, state, and province holiday sets in HR and leave management applications. ([Source Code](https://github.com))
-
-* [Nextcloud Calendar](https://nextcloud.com) - Self-hosted CalDAV calendar platform enabling teams to publish and subscribe to shared "Out of Office" and PTO feeds. ([Source Code](https://github.com))
-
-
-
----
-
-
-
-## SaaS / Hosted Platforms
-
-### Sector Overview & Market Dynamics
+### 📊 Sector Overview & Market Dynamics
 
 The global leave and absence management software market is estimated at **$1.34 billion to $1.69 billion in 2026**, growing at a **9.5%–12% CAGR**. The sector is **moderately fragmented**: enterprise adoption leans toward large all-in-one HCM suites (e.g., Paycom, Rippling, Deel), while SMBs and remote teams sustain a wide tail of specialized, regional, and ChatOps-native SaaS vendors due to varying local labor laws and statutory leave rules.
 
@@ -146,12 +105,27 @@ The global leave and absence management software market is estimated at **$1.34 
 
 
 
-## Contributing
-
-
+## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request to add more open-source PTO trackers, HRIS leave modules, ChatOps bots, holiday calculation libraries, or hosted time-off management platforms.
 
+---
 
+## ⭐ Star History
 
-## License
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Automated-Time-Off-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Automated-Time-Off-Management&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Automated Time-Off Management**! 🙏 If this curated list helped you or your team, please consider:
+
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your engineering, HR, or operations community
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## 📄 License
