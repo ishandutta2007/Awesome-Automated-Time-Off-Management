@@ -118,37 +118,27 @@ A curated list of the best open-source automated time-off management software, d
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global leave and absence management software market is estimated at **$1.34 billion to $1.69 billion in 2026**, growing at a **9.5%–12% CAGR**. The sector is **moderately fragmented**: enterprise adoption leans toward large all-in-one HCM suites (e.g., Paycom, Rippling, Deel), while SMBs and remote teams sustain a wide tail of specialized, regional, and ChatOps-native SaaS vendors due to varying local labor laws and statutory leave rules.
 
-* [Paycom GONE (Automated Time-Off Request Management)](https://paycom.com) - Automated decision-making engine inside Paycom that evaluates time-off requests against pre-set staffing thresholds and business rules to approve or deny PTO automatically.
-
-* [Calamari](https://calamari.io) - Cloud leave management and time & attendance software featuring Slack/Teams integration, automated accrual rules, and multi-country public holiday calendars.
-
-* [LeaveBoard](https://leaveboard.com) - Cloud HR and leave management software automating PTO tracking, absence approvals, employee self-service, and real-time team availability calendars.
-
-* [AttendanceBot (Harmonize)](https://harmonizehq.com) - Conversational PTO management, time-tracking, and shift scheduling bot living natively inside Slack and Microsoft Teams.
-
-* [Timetastic](https://timetastic.co.uk) - Simple, dedicated online staff leave planner and absence tracker with instant manager approvals, Slack/Teams daily digests, and calendar feeds.
-
-* [PurelyHR](https://purelyhr.com) - Modular cloud HR software specializing in customizable time-off tracking, accrual rules, blackout dates, and employee performance management.
-
-* [Rippling Leave & Time Off](https://rippling.com) - Unified workforce platform automating PTO policies, global statutory leave compliance, blackout windows, and direct payroll syncing.
-
-* [BambooHR Time Off](https://bamboohr.com) - All-in-one HRIS featuring intuitive PTO accrual calculators, mobile request approvals, shared Who's Out calendars, and compliance reporting.
-
-* [Vacation Tracker](https://vacationtracker.io) - Leave tracking and PTO management system integrated with Slack, Microsoft Teams, and Google Workspace featuring customizable leave types and rollover rules.
-
-* [Pause (getpause.com)](https://getpause.com) - Modern, lightweight team leave management tool built for remote teams with Slack/Google Calendar sync and automated PTO notifications.
-
-* [CharlieHR (Time Off)](https://charliehr.com) - Cloud HR platform for small businesses offering automated holiday allowances, carry-over rules, and Slack out-of-office updates.
-
-* [Keka HR](https://keka.com) - Modern cloud HR and payroll platform offering customizable leave policies, sandwich rules, compensatory offs, and automated approval workflows.
-
-* [Zoho People (Leave Management)](https://zoho.com) - Cloud HRIS platform providing automated leave accrual rules, Bradford Factor tracking, holiday calendars, and mobile approvals.
-
-* [Deel Engage / PTO](https://deel.com) - Global HR and Slack plugin solution managing localized statutory leave policies and time-off approvals across distributed international teams.
-
-* [Gusto Time Off](https://gusto.com) - Small business HR and payroll platform offering customizable PTO policies, automated accrual tracking, and seamless payroll integration.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Free Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Deel Engage / PTO](https://deel.com) | Global HR and Slack plugin solution managing localized statutory leave policies and time-off approvals across distributed international teams. | Core HRIS starts at **$5/employee/mo** (Deel Engage add-on at **$20/worker/mo**). | **Forever-free** Deel HR Core tier for up to **200 employees** (includes basic HRIS & PTO tracking). | **$17.3B valuation** / **$1.5B+ ARR** |
+| [Rippling Leave & Time Off](https://rippling.com) | Unified workforce platform automating PTO policies, global statutory leave compliance, blackout windows, and direct payroll syncing. | Base platform starts at **$8/employee/mo** (modular custom quote). | **No self-serve free trial** or free tier (sales-guided live demos only). | **$16.8B valuation** / **$1B+ ARR** |
+| [Zoho People (Leave Management)](https://zoho.com) | Cloud HRIS platform providing automated leave accrual rules, Bradford Factor tracking, holiday calendars, and mobile approvals. | Essential HR starts at **$1.25/user/mo** (billed annually, 5-user min). | **Forever-free** plan for up to **5 users**, **1 admin**, and **250 MB storage**. | **~$12.5B est. valuation** / **~$1.4B–$1.5B revenue** |
+| [Paycom GONE](https://paycom.com) | Automated decision-making engine inside Paycom that evaluates time-off requests against pre-set staffing thresholds and business rules to approve or deny PTO automatically. | Custom enterprise quote based on headcount & modules (no public flat rate). | **No free trial** or free tier (sales-led live demos only). | **$11.1B market cap** / **$2.19B TTM revenue** |
+| [Gusto Time Off](https://gusto.com) | Small business HR and payroll platform offering customizable PTO policies, automated accrual tracking, and seamless payroll integration. | Simple plan starts at **$49/mo base + $6/employee/mo**. | **No free trial** or free tier for core W-2 payroll plans (free account setup; limited add-on trials). | **$9.3B valuation** / **$1B+ TTM revenue** |
+| [BambooHR Time Off](https://bamboohr.com) | All-in-one HRIS featuring intuitive PTO accrual calculators, mobile request approvals, shared Who's Out calendars, and compliance reporting. | Core plan starts at **$10/employee/mo** (**$250/mo** min for ≤25 employees). | **No permanent free tier**; **7-day or sales-requested trial sandbox** via demo. | **~$350M+ est. revenue** (private, multi-billion est. value) |
+| [Keka HR](https://keka.com) | Modern cloud HR and payroll platform offering customizable leave policies, sandwich rules, compensatory offs, and automated approval workflows. | Foundation plan starts at **₹6,999/mo (~$85/mo)** for up to 100 employees. | **No self-serve free trial** or free tier (sales-gated demo & PoC only). | **~$228M valuation** / **~$9.5M–$50M+ est. ARR** |
+| [CharlieHR (Time Off)](https://charliehr.com) | Cloud HR platform for small businesses offering automated holiday allowances, carry-over rules, and Slack out-of-office updates. | Core plan starts at **£4–£5/user/mo** (team-size bracket pricing). | **7-day free trial** (no credit card required; excludes Grow/Recruit add-ons). | **~$5M–$10M est. revenue** (private) |
+| [Timetastic](https://timetastic.co.uk) | Simple, dedicated online staff leave planner and absence tracker with instant manager approvals, Slack/Teams daily digests, and calendar feeds. | Business plan starts at **£1.20 ($1.50)/user/mo**. | **30-day free trial** on all plans (no credit card required). | **~$5.1M (£3.9M) annual revenue** (bootstrapped) |
+| [AttendanceBot (Harmonize)](https://harmonizehq.com) | Conversational PTO management, time-tracking, and shift scheduling bot living natively inside Slack and Microsoft Teams. | Standard plan starts at **$4/user/mo** (billed annually; $6 monthly). | **14-day free trial** (no credit card required; historical 5-user micro free tier). | **~$4.5M est. ARR** (bootstrapped) |
+| [Calamari](https://calamari.io) | Cloud leave management and time & attendance software featuring Slack/Teams integration, automated accrual rules, and multi-country public holiday calendars. | Time Off module starts at **$2.00/user/mo** (10-seat minimum fee). | **14-day free trial** (no credit card required; no permanent free tier). | **~$3.9M est. annual revenue** (private) |
+| [Vacation Tracker](https://vacationtracker.io) | Leave tracking and PTO management system integrated with Slack, Microsoft Teams, and Google Workspace featuring customizable leave types and rollover rules. | Core plan starts at **$2.00/user/mo** (25-user minimum, ~$50/mo floor). | **14-day free trial** (no credit card required) + limited **Free plan** for small teams. | **~$2M est. annual revenue** (bootstrapped) |
+| [PurelyHR](https://purelyhr.com) | Modular cloud HR software specializing in customizable time-off tracking, accrual rules, blackout dates, and employee performance management. | Base Staff module starts at **$5.00/employee/mo** (+ modular add-ons). | **21-day free trial** (no credit card required; includes free setup support). | **~$1M est. ARR** (private) |
+| [LeaveBoard](https://leaveboard.com) | Cloud HR and leave management software automating PTO tracking, absence approvals, employee self-service, and real-time team availability calendars. | Pro plan starts at **$1.35/user/mo**. | **Forever-free** plan for up to **9 employees** (transitions to paid on 10th user). | **Undisclosed** (bootstrapped SMB SaaS) |
+| [Pause (getpause.com)](https://getpause.com) | Modern, lightweight team leave management tool built for remote teams with Slack/Google Calendar sync and automated PTO notifications. | Flat rate of **$1.00/user/mo** (all features included). | **30-to-90-day free trial** depending on sign-up channel (no permanent free tier). | **Undisclosed** (bootstrapped micro-SaaS, 300+ companies) |
 
 
 
